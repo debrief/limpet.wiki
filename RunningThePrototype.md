@@ -14,3 +14,4 @@ Series of steps to run the development version of Limpet.
 * Select both location datasets, then right-click and try the spatial operations
 * Right-click in white-space of the editor, and select "Administration / Generate small dataset (20 items).
 * Selecting this smaller dataset will allow the frequency bin views to be work on the data. 
+* This dataset also includes more linked datasets.  The **Calculated distance* dataset is dependent on the value of **Ranged Speed Singled**.
