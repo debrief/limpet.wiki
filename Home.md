@@ -4,3 +4,6 @@ Welcome to the limpet wiki!
 
 [Running the limpet prototype](RunningThePrototype)
 
+
+## Development
+[Performing the maven build](AutomatedBuild)
