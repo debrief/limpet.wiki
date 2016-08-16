@@ -23,7 +23,7 @@ On Windows, it is
 
 ## Maven Tasks as Eclipse external task
 
-### Maven update versions
-* Location:    `/Volumes/Sys_Slow/NoBackup/Downloads/apache-maven-3.0.5/bin/mvn`
-* Working Directory:  `/Users/ian/git/deb_38_trial`
-* Arguments:   `org.eclipse.tycho:tycho-versions-plugin:update-pom`
+### Maven build
+* Location:   ` /usr/bin/mvn`
+* Working Directory: ` /Users/xxx/git/limpet/`
+* Arguments:  ` clean verify -DskipTests`
