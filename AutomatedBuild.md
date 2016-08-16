@@ -20,3 +20,10 @@ On Windows, it is
 
     set MAVEN_OPTS=-Xmx1024M -Xms256M -XX:PermSize=128M -XX:MaxPermSize=256M
 (set instead of export and without ") or define MAVEN_OPTS in Windows Environment.
+
+## Maven Tasks as Eclipse external task
+
+### Maven update versions
+* Location:    `/Volumes/Sys_Slow/NoBackup/Downloads/apache-maven-3.0.5/bin/mvn`
+* Working Directory:  `/Users/ian/git/deb_38_trial`
+* Arguments:   `org.eclipse.tycho:tycho-versions-plugin:update-pom`
